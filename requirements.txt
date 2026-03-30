@@ -1,0 +1,7 @@
+langchain
+langchain-anthropic
+langgraph
+langchain-groq
+python-dotenv
+requests
+beautifulsoup4
